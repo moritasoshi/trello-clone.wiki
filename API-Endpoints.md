@@ -116,7 +116,7 @@
       <td class="s0" dir="ltr">✔︎</td>
       <td class="s0" dir="ltr">Update</td>
       <td class="s0" dir="ltr">board</td>
-      <td class="s0" dir="ltr">/board</td>
+      <td class="s0" dir="ltr">/board/{id}</td>
       <td class="s0" dir="ltr">PUT</td>
       <td class="s0" dir="ltr">204 No Content</td>
       <td class="s0 softmerge" dir="ltr">
@@ -129,7 +129,7 @@
       <td class="s0" dir="ltr">✔︎</td>
       <td class="s0" dir="ltr">Update</td>
       <td class="s0" dir="ltr">tile</td>
-      <td class="s0" dir="ltr">/tile</td>
+      <td class="s0" dir="ltr">/tile/{id}</td>
       <td class="s0" dir="ltr">PUT</td>
       <td class="s0" dir="ltr">204 No Content</td>
       <td class="s0 softmerge" dir="ltr">
@@ -155,7 +155,7 @@
       <td class="s0" dir="ltr">✔︎</td>
       <td class="s0" dir="ltr">Update</td>
       <td class="s0" dir="ltr">card</td>
-      <td class="s0" dir="ltr">/card</td>
+      <td class="s0" dir="ltr">/card/{id}</td>
       <td class="s0" dir="ltr">PUT</td>
       <td class="s0" dir="ltr">204 No Content</td>
       <td class="s0 softmerge" dir="ltr">
