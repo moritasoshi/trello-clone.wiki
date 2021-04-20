@@ -22,7 +22,7 @@
       <td class="s0" dir="ltr">GET</td>
       <td class="s0" dir="ltr">200 OK</td>
       <td class="s0" dir="ltr">404 Not Found</td>
-      <td class="s0" dir="ltr">全件取得</td>
+      <td class="s0" dir="ltr">ボード一覧の取得</td>
     </tr>
     <tr style="height:20px;">
       <td class="s0"></td>
@@ -46,7 +46,20 @@
       <td class="s0 softmerge" dir="ltr">
         <div class="softmerge-inner" style="width: 121px; left: -1px;">400 Bad Request</div>
       </td>
-      <td class="s0" dir="ltr">作成</td>
+      <td class="s0" dir="ltr">ユーザー登録</td>
+    </tr>
+    <tr style="height:20px;">
+      <td class="s0" dir="ltr"></td>
+      <td class="s0" dir="ltr">✔︎</td>
+      <td class="s0" dir="ltr">Create</td>
+      <td class="s0" dir="ltr">user</td>
+      <td class="s0" dir="ltr">/login</td>
+      <td class="s0" dir="ltr">POST</td>
+      <td class="s0" dir="ltr">200 OK</td>
+      <td class="s0 softmerge" dir="ltr">
+        <div class="softmerge-inner" style="width: 121px; left: -1px;">400 Bad Request</div>
+      </td>
+      <td class="s0" dir="ltr">ログイン</td>
     </tr>
     <tr style="height:20px;">
       <td class="s0" dir="ltr"></td>
