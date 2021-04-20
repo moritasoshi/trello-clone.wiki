@@ -18,7 +18,7 @@
       <td class="s0" dir="ltr">✔︎</td>
       <td class="s0" dir="ltr">Read</td>
       <td class="s0" dir="ltr">board一覧</td>
-      <td class="s0" dir="ltr">/api/boards</td>
+      <td class="s0" dir="ltr">/boards</td>
       <td class="s0" dir="ltr">GET</td>
       <td class="s0" dir="ltr">200 OK</td>
       <td class="s0" dir="ltr">404 Not Found</td>
@@ -39,8 +39,21 @@
       <td class="s0" dir="ltr"></td>
       <td class="s0" dir="ltr">✔︎</td>
       <td class="s0" dir="ltr">Create</td>
+      <td class="s0" dir="ltr">user</td>
+      <td class="s0" dir="ltr">/user</td>
+      <td class="s0" dir="ltr">POST</td>
+      <td class="s0" dir="ltr">201 Created</td>
+      <td class="s0 softmerge" dir="ltr">
+        <div class="softmerge-inner" style="width: 121px; left: -1px;">400 Bad Request</div>
+      </td>
+      <td class="s0" dir="ltr">作成</td>
+    </tr>
+    <tr style="height:20px;">
+      <td class="s0" dir="ltr"></td>
+      <td class="s0" dir="ltr">✔︎</td>
+      <td class="s0" dir="ltr">Create</td>
       <td class="s0" dir="ltr">board</td>
-      <td class="s0" dir="ltr">/api/board</td>
+      <td class="s0" dir="ltr">/board</td>
       <td class="s0" dir="ltr">POST</td>
       <td class="s0" dir="ltr">201 Created</td>
       <td class="s0 softmerge" dir="ltr">
@@ -103,20 +116,20 @@
       <td class="s0" dir="ltr">✔︎</td>
       <td class="s0" dir="ltr">Update</td>
       <td class="s0" dir="ltr">tile</td>
-      <td class="s0" dir="ltr">/api/tile</td>
+      <td class="s0" dir="ltr">/tile</td>
       <td class="s0" dir="ltr">PUT</td>
       <td class="s0" dir="ltr">204 No Content</td>
       <td class="s0 softmerge" dir="ltr">
         <div class="softmerge-inner" style="width: 121px; left: -1px;">400 Bad Request<br>409 Conflict</div>
       </td>
-      <td class="s0" dir="ltr">ボード名の更新</td>
+      <td class="s0" dir="ltr">タイル名の更新</td>
     </tr>
     <tr style="height:20px;">
       <td class="s0"></td>
       <td class="s0" dir="ltr"></td>
       <td class="s0" dir="ltr">Update</td>
       <td class="s0" dir="ltr">tiles</td>
-      <td class="s0" dir="ltr">/api/tiles</td>
+      <td class="s0" dir="ltr">/tiles</td>
       <td class="s0" dir="ltr">PUT</td>
       <td class="s0" dir="ltr">204 No Content</td>
       <td class="s0 softmerge" dir="ltr">
