@@ -89,7 +89,7 @@
     </tr>
     <tr style="height:20px;">
       <td class="s0" dir="ltr"></td>
-      <td class="s0" dir="ltr">✔︎</td>
+      <td class="s0" dir="ltr"></td>
       <td class="s0" dir="ltr">Create</td>
       <td class="s0" dir="ltr">card</td>
       <td class="s0" dir="ltr">/card</td>
@@ -113,7 +113,7 @@
     </tr>
     <tr style="height:20px;">
       <td class="s0" dir="ltr"></td>
-      <td class="s0" dir="ltr">✔︎</td>
+      <td class="s0" dir="ltr"></td>
       <td class="s0" dir="ltr">Update</td>
       <td class="s0" dir="ltr">board</td>
       <td class="s0" dir="ltr">/board/{id}</td>
@@ -126,7 +126,7 @@
     </tr>
     <tr style="height:20px;">
       <td class="s0" dir="ltr"></td>
-      <td class="s0" dir="ltr">✔︎</td>
+      <td class="s0" dir="ltr"></td>
       <td class="s0" dir="ltr">Update</td>
       <td class="s0" dir="ltr">tile</td>
       <td class="s0" dir="ltr">/tile/{id}</td>
@@ -152,7 +152,7 @@
     </tr>
     <tr style="height:20px;">
       <td class="s0"></td>
-      <td class="s0" dir="ltr">✔︎</td>
+      <td class="s0" dir="ltr"></td>
       <td class="s0" dir="ltr">Update</td>
       <td class="s0" dir="ltr">card</td>
       <td class="s0" dir="ltr">/card/{id}</td>
@@ -176,7 +176,7 @@
     </tr>
     <tr style="height:20px;">
       <td class="s0"></td>
-      <td class="s0" dir="ltr">✔︎</td>
+      <td class="s0" dir="ltr"></td>
       <td class="s0" dir="ltr">Delete</td>
       <td class="s0" dir="ltr">board</td>
       <td class="s0 softmerge" dir="ltr">
@@ -191,7 +191,7 @@
     </tr>
     <tr style="height:20px;">
       <td class="s0"></td>
-      <td class="s0" dir="ltr">✔︎</td>
+      <td class="s0" dir="ltr"></td>
       <td class="s0" dir="ltr">Delete</td>
       <td class="s0" dir="ltr">tile</td>
       <td class="s0" dir="ltr">/tile/{id}</td>
@@ -204,7 +204,7 @@
     </tr>
     <tr style="height:20px;">
       <td class="s0"></td>
-      <td class="s0" dir="ltr">✔︎</td>
+      <td class="s0" dir="ltr"></td>
       <td class="s0" dir="ltr">Delete</td>
       <td class="s0" dir="ltr">card</td>
       <td class="s0 softmerge" dir="ltr">
