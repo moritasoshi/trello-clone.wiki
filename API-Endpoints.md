@@ -15,7 +15,7 @@
   <tbody>
     <tr style="height:20px;">
       <td class="s0" dir="ltr"></td>
-      <td class="s0" dir="ltr">✔︎</td>
+      <td class="s0" dir="ltr"></td>
       <td class="s0" dir="ltr">Read</td>
       <td class="s0" dir="ltr">board一覧</td>
       <td class="s0" dir="ltr">/boards</td>
