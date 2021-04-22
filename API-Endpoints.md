@@ -40,19 +40,6 @@
       <td class="s0" dir="ltr">✔︎</td>
       <td class="s0" dir="ltr">Create</td>
       <td class="s0" dir="ltr">user</td>
-      <td class="s0" dir="ltr">/user</td>
-      <td class="s0" dir="ltr">POST</td>
-      <td class="s0" dir="ltr">201 Created</td>
-      <td class="s0 softmerge" dir="ltr">
-        <div class="softmerge-inner" style="width: 121px; left: -1px;">400 Bad Request</div>
-      </td>
-      <td class="s0" dir="ltr">ユーザー登録</td>
-    </tr>
-    <tr style="height:20px;">
-      <td class="s0" dir="ltr"></td>
-      <td class="s0" dir="ltr">✔︎</td>
-      <td class="s0" dir="ltr">Create</td>
-      <td class="s0" dir="ltr">user</td>
       <td class="s0" dir="ltr">/auth/sign-up</td>
       <td class="s0" dir="ltr">POST</td>
       <td class="s0" dir="ltr">200 OK</td>
